@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "phase5_2_mapped_communication_structures",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "element": "node", "id": 6759131549, "man_made": "tower", "tower:construction": "lattice_steel", "tower:type": "communication" }, "geometry": { "type": "Point", "coordinates": [ 110.9335986, 1.514715 ] } },
+{ "type": "Feature", "properties": { "element": "node", "id": 12548986934, "man_made": "mast", "tower:construction": null, "tower:type": "communication" }, "geometry": { "type": "Point", "coordinates": [ 111.0002715, 1.5309519 ] } }
+]
+}

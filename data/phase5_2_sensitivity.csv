@@ -1,0 +1,5 @@
+scenario,spearman_correlation_with_current,top10_overlap_count,scenario_role
+need_heavy,0.9308000302183274,9,Weight sensitivity
+public_value_heavy,0.8939336707713227,8,Weight sensitivity
+accessibility_heavy,0.9530608647478028,9,Weight sensitivity
+osm_infrastructure_context,0.7772909269471935,8,Diagnostic context only

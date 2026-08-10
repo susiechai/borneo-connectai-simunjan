@@ -1,0 +1,8 @@
+data_group,available,feature_count,source,interpretation,confidence,scoring_role
+named_settlements,True,200,OpenStreetMap,Mapped place names; completeness varies,Moderate,Community naming and aggregation
+settlement_clusters,True,190,Derived from Overture buildings,"Analytical clusters, not official community boundaries",Moderate,Community naming fallback
+communication_towers,True,2,OpenStreetMap,"Mapped public proxy, not official operator inventory",Low - incomplete volunteered inventory,Map and scenario context only
+power_infrastructure,True,4,OpenStreetMap,Mapped lines/substations; completeness varies,Low - incomplete volunteered inventory,Map context only
+river_network,True,127,OpenStreetMap waterway fallback,HydroRIVERS returned no features within the study buffer.,Moderate - OpenStreetMap fallback,Primary environmental screening
+protected_areas,False,0,OpenStreetMap,"Mapped proxy, not an official legal inventory",Unavailable,Excluded and reported missing
+fibre_routes,False,0,No dependable open route-level source identified,Recommended for future provider/regulator collaboration,Unavailable,Excluded and reported missing

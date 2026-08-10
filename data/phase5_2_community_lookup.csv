@@ -1,0 +1,109 @@
+grid_id,community_key,community_label,community_label_source,community_label_distance_km,place_label,place_distance_km,cluster_label,cluster_distance_km,population_sum
+1,overture_cluster_85,Settlement cluster 85,Overture building cluster,2.5528643248976297,Kampung Lubok Ria,5.796195681476731,Settlement cluster 85,2.5528643248976297,0.0
+2,osm_place_10,Kampung Lubok Ria,OpenStreetMap named place,4.290432889380128,Kampung Lubok Ria,4.290432889380128,Settlement cluster 100,2.5989020950873027,0.0
+3,overture_cluster_101,Settlement cluster 101,Overture building cluster,0.887682073240328,Kampung Naie Baru,5.506553680336532,Settlement cluster 101,0.887682073240328,0.0
+4,osm_place_19,Kampung Gumpey,OpenStreetMap named place,3.2133726275368804,Kampung Gumpey,3.2133726275368804,Settlement cluster 170,2.090406151099754,0.0
+5,overture_cluster_83,Settlement cluster 83,Overture building cluster,0.4904624114025087,Kampung Sungai Paku,5.655634254915611,Settlement cluster 83,0.4904624114025087,501.46856689453125
+6,osm_place_120,Kampung Lubok Buntin,OpenStreetMap named place,4.458259075322272,Kampung Lubok Buntin,4.458259075322272,Settlement cluster 84,1.225025806795652,0.0
+7,osm_place_118,Kampung Ensengei,OpenStreetMap named place,3.6746967771686596,Kampung Ensengei,3.6746967771686596,Settlement cluster 89,0.41023576498383085,0.0
+8,osm_place_118,Kampung Ensengei,OpenStreetMap named place,2.4109836239909126,Kampung Ensengei,2.4109836239909126,Settlement cluster 105,0.22257255725512023,0.0
+9,osm_place_133,Kampung Datuk Patinggi Muai,OpenStreetMap named place,0.2070298053277493,Kampung Datuk Patinggi Muai,0.2070298053277493,Settlement cluster 62,1.5345712020622861,66.78370666503906
+10,osm_place_19,Kampung Gumpey,OpenStreetMap named place,0.3640384258220299,Kampung Gumpey,0.3640384258220299,Settlement cluster 168,0.2431557758072956,103.02165985107422
+11,osm_place_124,Kampung Benat,OpenStreetMap named place,2.1608725013771877,Kampung Benat,2.1608725013771877,Settlement cluster 171,0.923337845114274,171.99722290039062
+12,osm_place_120,Kampung Lubok Buntin,OpenStreetMap named place,0.6103661083385263,Kampung Lubok Buntin,0.6103661083385263,Settlement cluster 172,0.60832328426609,20.26643180847168
+13,osm_place_77,Kampung Tanjung Harapan,OpenStreetMap named place,0.4144045469897801,Kampung Tanjung Harapan,0.4144045469897801,Settlement cluster 177,1.8948247319787224,417.63397216796875
+14,osm_place_38,Kampung Selangking,OpenStreetMap named place,1.7432034149925062,Kampung Selangking,1.7432034149925062,Settlement cluster 188,0.797271093445478,15.893509864807129
+15,osm_place_131,Kampung Senyabah,OpenStreetMap named place,3.5423432771799583,Kampung Senyabah,3.5423432771799583,Settlement cluster 64,0.8753887822957632,0.0
+16,osm_place_131,Kampung Senyabah,OpenStreetMap named place,2.790892332912867,Kampung Senyabah,2.790892332912867,Settlement cluster 61,1.8524491717812306,3956.223876953125
+17,osm_place_4,Gedong,OpenStreetMap named place,3.7449404508279516,Gedong,3.7449404508279516,Settlement cluster 78,1.9934928049310205,157.32748413085938
+18,osm_place_123,Kampung Lubok Punggor,OpenStreetMap named place,2.308705688013224,Kampung Lubok Punggor,2.308705688013224,Settlement cluster 80,2.456754067257595,189.03091430664062
+19,osm_place_127,Kampung Sungai Alit / Temiang,OpenStreetMap named place,1.3160940246807393,Kampung Sungai Alit / Temiang,1.3160940246807393,Settlement cluster 175,1.354085595706577,181.36944580078125
+20,osm_place_128,Kampung Sabang,OpenStreetMap named place,0.9439547368978932,Kampung Sabang,0.9439547368978932,Settlement cluster 178,1.19565231935612,38.8322639465332
+21,osm_place_54,Kampung Seruyuk,OpenStreetMap named place,1.514172904497999,Kampung Seruyuk,1.514172904497999,Settlement cluster 186,2.352041435102666,421.78143310546875
+22,overture_cluster_63,Settlement cluster 63,Overture building cluster,0.615141117145189,Kampung Senyabah,7.2108318956351605,Settlement cluster 63,0.615141117145189,267.51202392578125
+23,overture_cluster_61,Settlement cluster 61,Overture building cluster,2.462652413773402,Gedong,6.3306919349235065,Settlement cluster 61,2.462652413773402,0.0
+24,overture_cluster_67,Settlement cluster 67,Overture building cluster,1.0777667147333074,Gedong,7.118306702404333,Settlement cluster 67,1.0777667147333074,17.89750099182129
+25,osm_place_161,Kampung Sungai Jong,OpenStreetMap named place,4.687480805013956,Kampung Sungai Jong,4.687480805013956,Settlement cluster 72,1.9850551473736373,0.0
+26,osm_place_161,Kampung Sungai Jong,OpenStreetMap named place,1.0689406746584584,Kampung Sungai Jong,1.0689406746584584,Settlement cluster 74,1.8565020022463117,1250.3651123046875
+27,osm_place_1,Simunjan,OpenStreetMap named place,1.9325825692547847,Simunjan,1.9325825692547847,Settlement cluster 183,1.643734709748154,2503.5234375
+28,osm_place_82,Kampung Sungai Ladong,OpenStreetMap named place,2.4657235568419296,Kampung Sungai Ladong,2.4657235568419296,Settlement cluster 185,1.2105321460947431,778.31103515625
+29,osm_place_52,Kampung Sungai Nibong,OpenStreetMap named place,1.761503053789742,Kampung Sungai Nibong,1.761503053789742,Settlement cluster 162,4.123152840392881,150.69302368164062
+30,osm_place_51,Sebangan,OpenStreetMap named place,2.4560572926353745,Sebangan,2.4560572926353745,Settlement cluster 161,3.0862624861667087,0.0
+31,overture_cluster_43,Settlement cluster 43,Overture building cluster,1.516856747631549,Kampung Ensebang Kuari,10.890907952626437,Settlement cluster 43,1.516856747631549,156.67022705078125
+32,overture_cluster_45,Settlement cluster 45,Overture building cluster,1.1390739053159418,Kampung Senyabah,11.444062022253636,Settlement cluster 45,1.1390739053159418,24.84869956970215
+33,overture_cluster_46,Settlement cluster 46,Overture building cluster,1.6713929590203527,Kampung Tebun,9.438966485255893,Settlement cluster 46,1.6713929590203527,450.96051025390625
+34,overture_cluster_52,Settlement cluster 52,Overture building cluster,2.189213629263442,Kampung Simunjan Jaya,6.712009685599937,Settlement cluster 52,2.189213629263442,49.98310852050781
+35,osm_place_157,Kampung Sungai Lingkau,OpenStreetMap named place,2.25568456435775,Kampung Sungai Lingkau,2.25568456435775,Settlement cluster 54,2.629377118724322,64.29286193847656
+36,osm_place_158,Kampung Melanjok,OpenStreetMap named place,0.6999997975437294,Kampung Melanjok,0.6999997975437294,Settlement cluster 60,1.8033610343924662,1666.168701171875
+37,osm_place_159,Kampung Gunung Ngeli,OpenStreetMap named place,3.2516024932367715,Kampung Gunung Ngeli,3.2516024932367715,Settlement cluster 165,0.21368720865702331,0.0
+38,osm_place_53,Kampung Pantu Plaie,OpenStreetMap named place,2.5370956526956916,Kampung Pantu Plaie,2.5370956526956916,Settlement cluster 164,2.4158082466414457,0.0
+39,osm_place_80,Kampung Segali,OpenStreetMap named place,2.485023716124521,Kampung Segali,2.485023716124521,Settlement cluster 164,2.7616730785358428,125.8714828491211
+40,osm_place_163,Kampung Tungkah,OpenStreetMap named place,0.8445095768254904,Kampung Tungkah,0.8445095768254904,Settlement cluster 161,0.8251028126595213,1673.302490234375
+41,osm_place_56,Kampung Bajong Tengah,OpenStreetMap named place,1.1064542404903406,Kampung Bajong Tengah,1.1064542404903406,Settlement cluster 161,3.2315113541176506,54.938323974609375
+42,osm_place_44,Kampung Sungai Pinang,OpenStreetMap named place,4.463599119283324,Kampung Sungai Pinang,4.463599119283324,Settlement cluster 13,0.7196157331034617,785.9868774414062
+43,overture_cluster_26,Settlement cluster 26,Overture building cluster,1.451681926512421,Kampung Sungai Pinang,9.815774285734616,Settlement cluster 26,1.451681926512421,0.0
+44,overture_cluster_28,Settlement cluster 28,Overture building cluster,1.3786272759272782,Kampung Tebun,8.815434062372255,Settlement cluster 28,1.3786272759272782,0.0
+45,osm_place_146,Kampung Tebun,OpenStreetMap named place,4.912681307966569,Kampung Tebun,4.912681307966569,Settlement cluster 55,3.4827648759848002,735.8206176757812
+46,osm_place_146,Kampung Tebun,OpenStreetMap named place,4.533982527453679,Kampung Tebun,4.533982527453679,Settlement cluster 58,4.0590010964486645,0.0
+47,osm_place_151,Kampung Temiang,OpenStreetMap named place,1.7308094333165713,Kampung Temiang,1.7308094333165713,Settlement cluster 56,2.1762934476624083,133.7646484375
+48,osm_place_160,Kampung Sual,OpenStreetMap named place,1.8790466385337987,Kampung Sual,1.8790466385337987,Settlement cluster 56,3.056463434450688,271.1352844238281
+49,overture_cluster_165,Settlement cluster 165,Overture building cluster,4.985502548296314,Kampung Sual,5.189820131085035,Settlement cluster 165,4.985502548296314,0.0
+50,osm_place_170,Kampung Sungai Ijok,OpenStreetMap named place,2.406547957485592,Kampung Sungai Ijok,2.406547957485592,Settlement cluster 158,2.2021760132076253,0.0
+51,osm_place_57,Kampung Ensika Lama,OpenStreetMap named place,1.2821831643361743,Kampung Ensika Lama,1.2821831643361743,Settlement cluster 159,0.20776566497743654,105.07130432128906
+52,osm_place_58,Kampung Kakus Ensika,OpenStreetMap named place,1.399977712961083,Kampung Kakus Ensika,1.399977712961083,Settlement cluster 189,1.377648436797588,628.3709716796875
+53,osm_place_56,Kampung Bajong Tengah,OpenStreetMap named place,1.7283274900457701,Kampung Bajong Tengah,1.7283274900457701,Settlement cluster 189,4.0723305110697225,0.0
+54,overture_cluster_1,Settlement cluster 1,Overture building cluster,2.685798408159592,Kampung Jirok,6.2030807903666565,Settlement cluster 1,2.685798408159592,0.0
+55,osm_place_25,Kampung Jirok,OpenStreetMap named place,1.960945932792786,Kampung Jirok,1.960945932792786,Settlement cluster 3,2.524190255629935,610.1754150390625
+56,osm_place_44,Kampung Sungai Pinang,OpenStreetMap named place,3.0521272923403626,Kampung Sungai Pinang,3.0521272923403626,Settlement cluster 16,2.6799753303431495,963.1814575195312
+57,overture_cluster_22,Settlement cluster 22,Overture building cluster,1.1203078239515505,Kampung Gawang,7.631394249158536,Settlement cluster 22,1.1203078239515505,79.42391967773438
+58,osm_place_135,Kampung Semalatong,OpenStreetMap named place,4.762837636251637,Kampung Semalatong,4.762837636251637,Settlement cluster 23,1.207678895080174,954.0396728515625
+59,osm_place_146,Kampung Tebun,OpenStreetMap named place,3.028991079139101,Kampung Tebun,3.028991079139101,Settlement cluster 119,0.5197134064140522,0.0
+60,osm_place_145,Kampung Keniong,OpenStreetMap named place,0.525135255378844,Kampung Keniong,0.525135255378844,Settlement cluster 123,2.0833517167935187,342.6857604980469
+61,osm_place_151,Kampung Temiang,OpenStreetMap named place,4.989731027874861,Kampung Temiang,4.989731027874861,Settlement cluster 129,0.94473375696102,0.0
+62,overture_cluster_128,Settlement cluster 128,Overture building cluster,1.111699864916799,Kampung Sungai Raya,5.71635512051553,Settlement cluster 128,1.111699864916799,0.0
+63,osm_place_70,Kampung Entangor,OpenStreetMap named place,4.847159002011581,Kampung Entangor,4.847159002011581,Settlement cluster 151,2.1156396481806734,0.0
+64,osm_place_70,Kampung Entangor,OpenStreetMap named place,0.816235517996873,Kampung Entangor,0.816235517996873,Settlement cluster 147,0.8037058824122474,197.929931640625
+65,osm_place_68,Kampung Jeragam,OpenStreetMap named place,0.6299316440059588,Kampung Jeragam,0.6299316440059588,Settlement cluster 155,0.32837144018104786,417.076904296875
+66,osm_place_41,Kampung Tebelu,OpenStreetMap named place,1.3354212622560404,Kampung Tebelu,1.3354212622560404,Settlement cluster 167,1.253826576556053,1985.65478515625
+67,overture_cluster_9,Settlement cluster 9,Overture building cluster,5.700982658714322,Kampung Sabal Jaya,5.668358142368219,Settlement cluster 9,5.700982658714322,0.0
+68,osm_place_48,Kampung Sabal Jaya,OpenStreetMap named place,2.8264265476776105,Kampung Sabal Jaya,2.8264265476776105,Settlement cluster 4,2.948525968203309,238.40211486816406
+69,osm_place_45,Kampung Sungai Aping,OpenStreetMap named place,1.8965270906055633,Kampung Sungai Aping,1.8965270906055633,Settlement cluster 11,0.18187939414849547,1063.1715087890625
+70,overture_cluster_19,Settlement cluster 19,Overture building cluster,1.6829242845171204,Salcra Jaong Estate,6.758102379936079,Settlement cluster 19,1.6829242845171204,352.04022216796875
+71,osm_place_129,Kampung Isu,OpenStreetMap named place,2.5863709890011237,Kampung Isu,2.5863709890011237,Settlement cluster 20,2.5758929841253027,350.5982971191406
+72,osm_place_137,Kampung Gayau,OpenStreetMap named place,0.7712333763481746,Kampung Gayau,0.7712333763481746,Settlement cluster 108,1.9694835375647337,976.9027099609375
+73,osm_place_142,Kampung Kepayang,OpenStreetMap named place,1.6989986162839472,Kampung Kepayang,1.6989986162839472,Settlement cluster 121,1.6221280162586211,182.18252563476562
+74,osm_place_142,Kampung Kepayang,OpenStreetMap named place,4.665533783924395,Kampung Kepayang,4.665533783924395,Settlement cluster 145,1.8016139138008012,0.0
+75,overture_cluster_146,Settlement cluster 146,Overture building cluster,1.2494134575058513,Kampung Kedumpai,8.956618110488522,Settlement cluster 146,1.2494134575058513,0.0
+76,overture_cluster_126,Settlement cluster 126,Overture building cluster,2.714262102183492,Kampung Entangor,7.507543676837435,Settlement cluster 126,2.714262102183492,0.0
+77,osm_place_67,Kampung Sagu,OpenStreetMap named place,3.8111935818843827,Kampung Sagu,3.8111935818843827,Settlement cluster 150,2.2796666748936505,0.0
+78,osm_place_67,Kampung Sagu,OpenStreetMap named place,0.9645899234039211,Kampung Sagu,0.9645899234039211,Settlement cluster 144,0.8606919806561568,5437.0107421875
+79,osm_place_43,Kampung Senayang,OpenStreetMap named place,0.946002195239187,Kampung Senayang,0.946002195239187,Settlement cluster 142,1.2130835404178426,329.07342529296875
+80,osm_place_33,Kampung Sabal Kurwin,OpenStreetMap named place,2.443049662178089,Kampung Sabal Kurwin,2.443049662178089,Settlement cluster 9,2.189937153086747,0.0
+81,osm_place_33,Kampung Sabal Kurwin,OpenStreetMap named place,1.9103715194420547,Kampung Sabal Kurwin,1.9103715194420547,Settlement cluster 7,1.8703450649820756,513.414794921875
+82,osm_place_178,Jaong Langgong,OpenStreetMap named place,2.9008835963770787,Jaong Langgong,2.9008835963770787,Settlement cluster 27,1.3037397449538153,0.0
+83,osm_place_129,Kampung Isu,OpenStreetMap named place,4.055898312585882,Kampung Isu,4.055898312585882,Settlement cluster 36,4.720103464371189,0.0
+84,osm_place_137,Kampung Gayau,OpenStreetMap named place,4.48589589455785,Kampung Gayau,4.48589589455785,Settlement cluster 36,1.4386194411021476,30.53055763244629
+85,osm_place_102,Kampung Kedumpai,OpenStreetMap named place,2.414846056029532,Kampung Kedumpai,2.414846056029532,Settlement cluster 110,1.7689658958146879,0.0
+86,osm_place_104,Kampung Sega,OpenStreetMap named place,2.5614412618624405,Kampung Sega,2.5614412618624405,Settlement cluster 117,2.437701639820488,221.37533569335938
+87,overture_cluster_141,Settlement cluster 141,Overture building cluster,2.3817340929670854,Kampung Sega,7.276431734680604,Settlement cluster 141,2.3817340929670854,0.0
+88,overture_cluster_139,Settlement cluster 139,Overture building cluster,5.690160750328876,Kampung Sungai Merah,6.886247068283637,Settlement cluster 139,5.690160750328876,0.0
+89,osm_place_74,Kampung Nap,OpenStreetMap named place,4.146637452508998,Kampung Nap,4.146637452508998,Settlement cluster 139,0.8287639258081617,31.081464767456055
+90,osm_place_101,Kampung Beliong,OpenStreetMap named place,0.3910239222111486,Kampung Beliong,0.3910239222111486,Settlement cluster 139,4.0158717700244795,654.554931640625
+91,osm_place_177,Abok Tekalong,OpenStreetMap named place,0.6853645042985999,Abok Tekalong,0.6853645042985999,Settlement cluster 8,0.6503098599515496,0.0
+92,osm_place_191,Ibol Muding,OpenStreetMap named place,1.9905012793244508,Ibol Muding,1.9905012793244508,Settlement cluster 33,0.9576529143104314,472.4439697265625
+93,osm_place_167,Simpang Mentu / Tuba,OpenStreetMap named place,0.4130002685749237,Simpang Mentu / Tuba,0.4130002685749237,Settlement cluster 113,1.6466735899273677,238.89776611328125
+94,osm_place_164,Kampung Sungai Indai,OpenStreetMap named place,2.3141644510803068,Kampung Sungai Indai,2.3141644510803068,Settlement cluster 138,1.8290465435436631,171.61239624023438
+95,osm_place_165,Kampung Plaie,OpenStreetMap named place,3.1044803201405515,Kampung Plaie,3.1044803201405515,Settlement cluster 134,2.9534806277079633,101.926025390625
+96,overture_cluster_137,Settlement cluster 137,Overture building cluster,4.285232040219661,Kampung Sungai Merah,5.219538554799051,Settlement cluster 137,4.285232040219661,0.0
+97,osm_place_171,Kampung Sungai Merah,OpenStreetMap named place,1.73582885797161,Kampung Sungai Merah,1.73582885797161,Settlement cluster 143,1.7214301453924474,0.0
+98,osm_place_171,Kampung Sungai Merah,OpenStreetMap named place,3.7615948335786005,Kampung Sungai Merah,3.7615948335786005,Settlement cluster 143,3.738709395322145,0.0
+99,osm_place_191,Ibol Muding,OpenStreetMap named place,3.7207934173260417,Ibol Muding,3.7207934173260417,Settlement cluster 34,3.843293049200137,0.0
+100,osm_place_168,Kampung Mentu,OpenStreetMap named place,3.6154987529859657,Kampung Mentu,3.6154987529859657,Settlement cluster 114,2.5638371142101835,0.0
+101,osm_place_166,Kampung Pendawan,OpenStreetMap named place,1.2630309117314358,Kampung Pendawan,1.2630309117314358,Settlement cluster 133,1.2664863606838648,506.68841552734375
+102,osm_place_165,Kampung Plaie,OpenStreetMap named place,3.1477500296434178,Kampung Plaie,3.1477500296434178,Settlement cluster 135,2.370931966997221,69.14695739746094
+103,overture_cluster_137,Settlement cluster 137,Overture building cluster,1.0025062548629113,Kampung Sungai Merah,5.874445055387004,Settlement cluster 137,1.0025062548629113,0.0
+104,osm_place_193,Tabong,OpenStreetMap named place,2.5426574793476484,Tabong,2.5426574793476484,Settlement cluster 114,5.044969393305009,0.0
+105,osm_place_196,Kampung Tuba,OpenStreetMap named place,2.3716677676587246,Kampung Tuba,2.3716677676587246,Settlement cluster 114,1.9494949020563146,34.69428253173828
+106,osm_place_196,Kampung Tuba,OpenStreetMap named place,3.4146216339478412,Kampung Tuba,3.4146216339478412,Settlement cluster 132,3.3900749339714427,0.0
+107,overture_cluster_136,Settlement cluster 136,Overture building cluster,5.086492280703253,Kampung Pendawan,6.383967389167313,Settlement cluster 136,5.086492280703253,0.0
+108,overture_cluster_136,Settlement cluster 136,Overture building cluster,2.5801282957569116,Kampung Plaie,8.338990533596167,Settlement cluster 136,2.5801282957569116,0.0
